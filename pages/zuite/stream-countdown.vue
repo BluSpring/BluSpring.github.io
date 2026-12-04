@@ -1,12 +1,12 @@
 <!--<template>
     <main :class="`w-full h-full m-auto absolute top-0 left-0 table ${this.mode == 'light' ? 'bg-[#eeeeee]' : 'text-white'}`">
-        <canvas ref="confetti" class="absolute top-0 left-0 pointer-events-none z-40 w-screen h-screen"></canvas>
+        <canvas ref="confetti" class="absolute top-0 left-0 pointer-events-none z-40 w-full h-full"></canvas>
 
         <h2 class="text-center left-0 right-0 pt-24 text-4xl m-auto text-[#7e1094] select-none">Zuite Stream Countdown</h2>
 
         <a class="text-white" :onClick="test">fuck</a>--><!--
 
-        <div class="text-center top-0 bottom-0 left-0 right-0 m-auto h-2/5 w-screen pt-12">
+        <div class="text-center top-0 bottom-0 left-0 right-0 m-auto h-2/5 w-full pt-12">
             <h6 class="top-4 left-0 right-0 m-auto text-3xl text-center text-[#a1569e] select-none pointer-events-none">{{ date }} &nbsp;&nbsp; {{ time }}</h6>
             <h4 ref="countdown" class="text-[#a8d1f3] left-0 right-0 m-auto text-7xl select-none pointer-events-none">{{countdown}}</h4>
         </div>

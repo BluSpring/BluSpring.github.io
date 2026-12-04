@@ -2,17 +2,17 @@
     <Title>New Year Countdown</Title>
 
     <main :class="`w-full h-full m-auto absolute top-0 left-0 table ${this.mode == 'light' ? 'bg-[#eeeeee]' : 'text-white'}`">
-        <canvas ref="confetti" class="absolute top-0 left-0 pointer-events-none z-40 w-screen h-screen"></canvas>
+        <canvas ref="confetti" class="absolute top-0 left-0 pointer-events-none z-40 w-full h-full"></canvas>
 
         <h2 class="text-center left-0 right-0 pt-24 text-4xl m-auto text-[#7e1094] select-none">New Years' Countdown</h2>
 
-        <div class="z-[1000] fixed top-0 left-0 w-screen h-screen bg-black bg-opacity-80">
+        <div class="z-[1000] fixed top-0 left-0 w-full h-full bg-black bg-opacity-80">
             <button class="absolute top-0 left-0 right-0 bottom-0 m-auto h-fit z-[1002] text-white border-2 border-white rounded-md p-3 text-2xl bg-red-900" :onClick="removeRequired">Due to browser policies, you are required to push this button for the music to automatically start playing.</button>
         </div>
 
         <!--<a class="text-white" :onClick="test">fuck</a>-->
 
-        <div class="text-center top-0 bottom-0 left-0 right-0 m-auto h-2/5 w-screen pt-12">
+        <div class="text-center top-0 bottom-0 left-0 right-0 m-auto h-2/5 w-full pt-12">
             <h6 class="top-4 left-0 right-0 m-auto text-3xl text-center text-[#a1569e] select-none pointer-events-none">{{ date }} &nbsp;&nbsp; {{ time }}</h6>
             <h4 ref="countdown" class="text-[#a8d1f3] left-0 right-0 m-auto text-7xl select-none pointer-events-none">{{countdown}}</h4>
 

@@ -95,11 +95,11 @@ export default {
         <!--<div class="circles"></div>-->
     </div>
 
-    <div class="card p-3 sm:p-10 text-center w-screen sm:w-11/12">
+    <div class="card p-3 sm:p-10 text-center w-full sm:w-11/12">
         <img src="/img/zuite/zuite_main.png" alt="zuite" class="mx-auto top-0 left-0 right-0 h-1/3 mb-8 rounded-full">
         <h3 class="text-4xl font-extrabold">Zuite's Resource Pack Mix</h3>
 
-        <div class="list text-sm sm:text-base w-screen sm:w-11/12">
+        <div class="list text-sm sm:text-base w-full sm:w-11/12">
             <template v-for="version in Object.keys(versions).sort((a, b) => (parseInt(b.split('.')[2] ?? 0) - parseInt(a.split('.')[2] ?? 0)) - parseInt(b.split('.')[1]) - parseInt(a.split('.')[1]))" :key="version">
                 <div class="version-button m-2 p-3 rounded-lg" @click="toggle[version] = !toggle[version]">
                     <i :class="`fas fa-caret-${!!toggle[version] ? 'up' : 'down'}`"></i> 
