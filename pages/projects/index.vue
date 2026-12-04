@@ -18,7 +18,7 @@
                     duration="2017-"
                 >
                     <ProjectCard color="cyan-400" image="kilt.png" name="Kilt">
-                        A Minecraft mod designed to load Forge mods in Fabric. Currently under very heavy development, and is very unstable.<br><br>
+                        A Minecraft mod designed to load NeoForge mods in Fabric. Currently under very heavy development.<br><br>
 
                         The development can be followed on <a href="https://github.com/KiltMC/Kilt">GitHub</a> and <a href="https://discord.gg/enGK2TymYJ">Discord</a>.
                     </ProjectCard>
@@ -34,15 +34,15 @@
 
                 <ProjectTeam color="pink-300" hoverColor="pink-200" image="crunchmunch.png" 
                     name="CrunchMunch Creations"
-                    description="A team of 3 Minecraft creators (myself, Zuite and FlopsyMimi) who came together and started making things together."
+                    description="A team of 4 Minecraft creators (myself, Zuite, FlopsyMimi and Overpoweredpeaches) who came together and started making things together."
                     background="crunchmunch.webp"
                     url="https://crunchmunch.xyz"
                     duration="2023-"
                 >
                     <ProjectCard color="green-400" image="chrunchy_christmas.webp" name="Chrunchy Christmas">
-                        A streamer-only Christmas charity event for raising money towards Jingle Jam, created alongside WraithStation
-                        and Vandal Events. Includes some of our own unique takes of popular minigames, and new never-before-seen minigames,
-                        such as a minigame that involves the Warden.
+                        A streamer-only Christmas charity event for raising money towards Jingle Jam, created alongside WraithStation. 
+                        Includes some of our own unique takes of popular minigames, and new never-before-seen minigames,
+                        such as a minigame that involves the Warden and the Ravager.
                     </ProjectCard>
 
                     <ProjectCard color="red-400" image="e.webp" name="The E Project">

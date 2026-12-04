@@ -9,17 +9,17 @@
         </div>
         <div class="container justify-between items-center mx-auto pt-12 w-2/3 md:w-1/3 text-center text-3xl md:text-4xl">
             <div class="pb-2">
-                <NuxtLink to="https://youtube.com/IndoHQBluYT" class="thing">3D Animator</NuxtLink> | <NuxtLink to="https://github.com/BluSpring" class="thing">Deve</NuxtLink><NuxtLink to="https://gitlab.com/BluSpring1" class="thing">loper</NuxtLink>
+                <NuxtLink to="https://youtube.com/@BluSpringStudios" class="thing">3D Animator</NuxtLink> | <NuxtLink to="https://github.com/BluSpring" class="thing">Deve</NuxtLink><NuxtLink to="https://gitlab.com/BluSpring1" class="thing">loper</NuxtLink>
             </div>
             <div class="seperator bg-blue-200 w-1/3 h-px mx-auto"></div>
             <div class="pt-2">
-                <NuxtLink to="https://twitch.tv/bluspring" class="thing">Streamer</NuxtLink> | <NuxtLink to="https://youtube.com/IndoHQBlu" class="thing">YouTuber</NuxtLink>
+                <NuxtLink to="https://twitch.tv/bluspring" class="thing">Streamer</NuxtLink> | <NuxtLink to="https://youtube.com/@BluSpringg" class="thing">YouTuber</NuxtLink>
             </div>
         </div>
         <div class="socials container justify-between items-center mx-auto pt-16 pb-6 w-2/3 text-center text-3xl md:text-5xl bottom-0">
             <NuxtLink to="https://twitter.com/BluSpringg" title="Twitter" class="px-5 twitter"><i class="fab fa-twitter"></i></NuxtLink>
             <NuxtLink to="https://twitch.tv/bluspring" title="Twitch" class="px-5 twitch"><i class="fab fa-twitch"></i></NuxtLink>
-            <NuxtLink to="https://youtube.com/IndoHQBlu" title="YouTube" class="px-5 youtube"><i class="fab fa-youtube"></i></NuxtLink>
+            <NuxtLink to="https://youtube.com/@BluSpringg" title="YouTube" class="px-5 youtube"><i class="fab fa-youtube"></i></NuxtLink>
             <NuxtLink to="https://discord.gg/CgJNzJBMf2" title="Discord" class="px-5 discord"><i class="fab fa-discord"></i></NuxtLink>
             <NuxtLink to="https://ko-fi.com/bluspring" title="Ko-Fi" class="px-5 ko-fi"><i class="fas fa-coffee-togo"></i></NuxtLink>
             <NuxtLink to="https://tumblr.bluspring.xyz" title="Tumblr" class="px-5 tumblr"><i class="fab fa-tumblr"></i></NuxtLink>
