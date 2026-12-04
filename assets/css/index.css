@@ -32,8 +32,6 @@ body {
     -webkit-user-drag: none;
     user-select: none;
     -moz-user-select: none;
-    overflow-y: hidden;
-    overflow-x: hidden;
 
     text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.6);
 }
